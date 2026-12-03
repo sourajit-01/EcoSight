@@ -1,0 +1,88 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: infrastructure/frontend.Dockerfile
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+  api:
+    build:
+      context: .
+      dockerfile: infrastructure/backend.Dockerfile
+    environment:
+      ECOSIGHT_REDIS_URL: redis://redis:6379/0
+      ECOSIGHT_SECURE_COOKIE: "${ECOSIGHT_SECURE_COOKIE:-0}"
+    volumes:
+      - runtime:/app/runtime
+    healthcheck:
+      test: ["CMD","curl","-fsS","http://localhost:8000/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+    depends_on:
+      - redis
+  worker:
+    build:
+      context: .
+      dockerfile: infrastructure/backend.Dockerfile
+    command: ["celery","-A","backend.worker:celery_app","worker","--concurrency=2","--loglevel=INFO"]
+    environment:
+      ECOSIGHT_REDIS_URL: redis://redis:6379/0
+    volumes:
+      - runtime:/app/runtime
+    depends_on:
+      api:
+        condition: service_healthy
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server","--appendonly","yes"]
+    volumes:
+      - queue:/data
+  postgres:
+    image: postgis/postgis:17-3.5
+    profiles: ["tracking"]
+    environment:
+      POSTGRES_USER: mlflow
+      POSTGRES_DB: mlflow
+      POSTGRES_PASSWORD: "${MLFLOW_DB_PASSWORD:-local-mlflow-demo}"
+    volumes:
+      - registry-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U mlflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  mlflow:
+    profiles: ["tracking"]
+    build:
+      context: .
+      dockerfile: infrastructure/mlflow.Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      MLFLOW_BACKEND_STORE_URI: "postgresql+psycopg://mlflow:${MLFLOW_DB_PASSWORD:-local-mlflow-demo}@postgres:5432/mlflow"
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - registry-artifacts:/mlflow/artifacts
+  prometheus:
+    profiles: ["monitoring"]
+    image: prom/prometheus:v3.5.0
+    volumes:
+      - ./infrastructure/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+  grafana:
+    profiles: ["monitoring"]
+    image: grafana/grafana:12.1.1
+    ports:
+      - "127.0.0.1:3001:3000"
+    volumes:
+      - ./infrastructure/grafana-datasource.yml:/etc/grafana/provisioning/datasources/prometheus.yml:ro
+volumes:
+  runtime:
+  queue:
+  registry-db:
+  registry-artifacts:

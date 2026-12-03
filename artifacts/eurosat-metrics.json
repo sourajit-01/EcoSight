@@ -1,0 +1,492 @@
+{
+  "dataset": "EuroSAT-MS",
+  "source": "https://doi.org/10.5281/zenodo.7711810",
+  "model": "Random Forest",
+  "seed": 42,
+  "split": "100 km EPSG:3035 cells with a 3 km internal edge buffer",
+  "counts": {
+    "train": 204,
+    "validation": 66,
+    "test": 87
+  },
+  "buffer": 43,
+  "blocks": {
+    "train": 97,
+    "validation": 28,
+    "test": 35
+  },
+  "accuracy": 0.735632183908046,
+  "macroF1": 0.6752481689262896,
+  "labels": [
+    "annual-crop",
+    "forest",
+    "herbaceous-vegetation",
+    "highway",
+    "industrial",
+    "pasture",
+    "permanent-crop",
+    "residential",
+    "river",
+    "sea-lake"
+  ],
+  "classification": {
+    "annual-crop": {
+      "precision": 1.0,
+      "recall": 0.125,
+      "f1-score": 0.2222222222222222,
+      "support": 8.0
+    },
+    "forest": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1-score": 0.875,
+      "support": 8.0
+    },
+    "herbaceous-vegetation": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "highway": {
+      "precision": 0.4,
+      "recall": 0.7272727272727273,
+      "f1-score": 0.5161290322580645,
+      "support": 11.0
+    },
+    "industrial": {
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "f1-score": 0.9565217391304348,
+      "support": 11.0
+    },
+    "pasture": {
+      "precision": 0.8181818181818182,
+      "recall": 0.75,
+      "f1-score": 0.782608695652174,
+      "support": 12.0
+    },
+    "permanent-crop": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.75,
+      "support": 7.0
+    },
+    "residential": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 8.0
+    },
+    "river": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1-score": 0.9,
+      "support": 10.0
+    },
+    "sea-lake": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 7.0
+    },
+    "accuracy": 0.735632183908046,
+    "macro avg": {
+      "precision": 0.7326515151515152,
+      "recall": 0.6984415584415584,
+      "f1-score": 0.6752481689262896,
+      "support": 87.0
+    },
+    "weighted avg": {
+      "precision": 0.7582549634273772,
+      "recall": 0.735632183908046,
+      "f1-score": 0.7082556392054868,
+      "support": 87.0
+    }
+  },
+  "confusion": [
+    [
+      1,
+      0,
+      0,
+      6,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      7,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      8,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      9,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7
+    ]
+  ],
+  "feature_importance": {
+    "B01": 0.037717943148837425,
+    "B02": 0.0746119206793287,
+    "B03": 0.06834690184464337,
+    "B04": 0.0721224492200937,
+    "B05": 0.05370856236543463,
+    "B06": 0.05075333310836418,
+    "B07": 0.0563851654239771,
+    "B08": 0.04934533124227338,
+    "B09": 0.06048725476653012,
+    "B10": 0.019139902821950196,
+    "B11": 0.06260410725282708,
+    "B12": 0.05329196662009072,
+    "B8A": 0.06680143793484143,
+    "NDVI": 0.078416284871294,
+    "NDWI": 0.09415610222522719,
+    "NDBI": 0.04720783828207648,
+    "NBR": 0.054903498192210326
+  },
+  "milliseconds_per_patch": 0.9578873564612291,
+  "patches_per_second": 1043.9640874834695,
+  "validation": [
+    {
+      "max_depth": 12,
+      "validation_macro_f1": 0.7718437118437119
+    },
+    {
+      "max_depth": null,
+      "validation_macro_f1": 0.7718437118437119
+    }
+  ],
+  "failures": [
+    {
+      "id": "AnnualCrop_2959",
+      "block": "49:26",
+      "center": [
+        18.655836855051966,
+        46.978774034387115
+      ],
+      "expected": "annual-crop",
+      "predicted": "highway"
+    },
+    {
+      "id": "AnnualCrop_2197",
+      "block": "36:29",
+      "center": [
+        1.1152275626483483,
+        48.902224972675896
+      ],
+      "expected": "annual-crop",
+      "predicted": "permanent-crop"
+    },
+    {
+      "id": "AnnualCrop_329",
+      "block": "48:26",
+      "center": [
+        16.76367664590931,
+        47.13300056043247
+      ],
+      "expected": "annual-crop",
+      "predicted": "highway"
+    },
+    {
+      "id": "AnnualCrop_1689",
+      "block": "49:26",
+      "center": [
+        18.61544801981634,
+        46.97341007638764
+      ],
+      "expected": "annual-crop",
+      "predicted": "highway"
+    },
+    {
+      "id": "AnnualCrop_764",
+      "block": "34:26",
+      "center": [
+        -0.9853108944929856,
+        46.11776499067387
+      ],
+      "expected": "annual-crop",
+      "predicted": "highway"
+    },
+    {
+      "id": "AnnualCrop_1898",
+      "block": "43:27",
+      "center": [
+        10.816244578720278,
+        48.22847871856989
+      ],
+      "expected": "annual-crop",
+      "predicted": "highway"
+    },
+    {
+      "id": "AnnualCrop_1640",
+      "block": "49:26",
+      "center": [
+        18.358919961187453,
+        47.01130437244655
+      ],
+      "expected": "annual-crop",
+      "predicted": "highway"
+    },
+    {
+      "id": "Forest_1589",
+      "block": "36:29",
+      "center": [
+        0.7232969525120754,
+        49.44358009030759
+      ],
+      "expected": "forest",
+      "predicted": "herbaceous-vegetation"
+    },
+    {
+      "id": "HerbaceousVegetation_763",
+      "block": "28:48",
+      "center": [
+        -20.96740781582737,
+        63.889574963560705
+      ],
+      "expected": "herbaceous-vegetation",
+      "predicted": "pasture"
+    },
+    {
+      "id": "HerbaceousVegetation_451",
+      "block": "44:26",
+      "center": [
+        11.38364665056706,
+        47.31357064684952
+      ],
+      "expected": "herbaceous-vegetation",
+      "predicted": "industrial"
+    },
+    {
+      "id": "HerbaceousVegetation_708",
+      "block": "56:14",
+      "center": [
+        24.964046024876005,
+        35.264814273117615
+      ],
+      "expected": "herbaceous-vegetation",
+      "predicted": "permanent-crop"
+    },
+    {
+      "id": "HerbaceousVegetation_2038",
+      "block": "44:26",
+      "center": [
+        11.611666923941499,
+        47.13989606314774
+      ],
+      "expected": "herbaceous-vegetation",
+      "predicted": "highway"
+    },
+    {
+      "id": "HerbaceousVegetation_1525",
+      "block": "44:26",
+      "center": [
+        11.167945267463885,
+        47.15415749476234
+      ],
+      "expected": "herbaceous-vegetation",
+      "predicted": "residential"
+    },
+    {
+      "id": "Highway_847",
+      "block": "41:31",
+      "center": [
+        6.992941352063854,
+        51.509035517345026
+      ],
+      "expected": "highway",
+      "predicted": "river"
+    },
+    {
+      "id": "Highway_1100",
+      "block": "34:37",
+      "center": [
+        -3.9580896682128515,
+        55.74465449026132
+      ],
+      "expected": "highway",
+      "predicted": "pasture"
+    },
+    {
+      "id": "Highway_1896",
+      "block": "42:29",
+      "center": [
+        8.836173688906282,
+        49.95958229329783
+      ],
+      "expected": "highway",
+      "predicted": "forest"
+    },
+    {
+      "id": "Pasture_1923",
+      "block": "34:27",
+      "center": [
+        -1.5881229566801145,
+        47.39375160083637
+      ],
+      "expected": "pasture",
+      "predicted": "permanent-crop"
+    },
+    {
+      "id": "Pasture_1377",
+      "block": "34:37",
+      "center": [
+        -3.778226221015027,
+        55.94039356856796
+      ],
+      "expected": "pasture",
+      "predicted": "highway"
+    },
+    {
+      "id": "Pasture_670",
+      "block": "39:32",
+      "center": [
+        4.99850631181086,
+        52.41091401255528
+      ],
+      "expected": "pasture",
+      "predicted": "highway"
+    },
+    {
+      "id": "PermanentCrop_788",
+      "block": "56:14",
+      "center": [
+        25.041929513940037,
+        35.28386869569388
+      ],
+      "expected": "permanent-crop",
+      "predicted": "residential"
+    },
+    {
+      "id": "Residential_861",
+      "block": "33:31",
+      "center": [
+        -4.121180020301624,
+        50.385867761581636
+      ],
+      "expected": "residential",
+      "predicted": "highway"
+    },
+    {
+      "id": "Residential_2281",
+      "block": "34:27",
+      "center": [
+        -1.5985820527012549,
+        47.271191114485006
+      ],
+      "expected": "residential",
+      "predicted": "highway"
+    },
+    {
+      "id": "River_1957",
+      "block": "43:32",
+      "center": [
+        9.910674180713745,
+        52.32291718424343
+      ],
+      "expected": "river",
+      "predicted": "highway"
+    }
+  ]
+}

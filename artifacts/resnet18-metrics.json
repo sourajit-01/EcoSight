@@ -1,0 +1,245 @@
+{
+  "model": "resnet18",
+  "dataset": "EuroSAT-MS",
+  "pretrained": true,
+  "seed": 42,
+  "accuracy": 0.6551724137931034,
+  "macroF1": 0.6404209124209125,
+  "labels": [
+    "annual-crop",
+    "forest",
+    "herbaceous-vegetation",
+    "highway",
+    "industrial",
+    "pasture",
+    "permanent-crop",
+    "residential",
+    "river",
+    "sea-lake"
+  ],
+  "classification": {
+    "annual-crop": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.5714285714285714,
+      "support": 8.0
+    },
+    "forest": {
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1-score": 0.4444444444444444,
+      "support": 8.0
+    },
+    "herbaceous-vegetation": {
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1-score": 0.5454545454545454,
+      "support": 5.0
+    },
+    "highway": {
+      "precision": 0.47368421052631576,
+      "recall": 0.8181818181818182,
+      "f1-score": 0.6,
+      "support": 11.0
+    },
+    "industrial": {
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1-score": 0.88,
+      "support": 11.0
+    },
+    "pasture": {
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1-score": 0.5714285714285714,
+      "support": 12.0
+    },
+    "permanent-crop": {
+      "precision": 0.75,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8,
+      "support": 7.0
+    },
+    "residential": {
+      "precision": 1.0,
+      "recall": 0.625,
+      "f1-score": 0.7692307692307693,
+      "support": 8.0
+    },
+    "river": {
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1-score": 0.7777777777777778,
+      "support": 10.0
+    },
+    "sea-lake": {
+      "precision": 1.0,
+      "recall": 0.2857142857142857,
+      "f1-score": 0.4444444444444444,
+      "support": 7.0
+    },
+    "accuracy": 0.6551724137931034,
+    "macro avg": {
+      "precision": 0.7117731829573934,
+      "recall": 0.6386038961038961,
+      "f1-score": 0.6404209124209125,
+      "support": 87.0
+    },
+    "weighted avg": {
+      "precision": 0.7113415723216087,
+      "recall": 0.6551724137931034,
+      "f1-score": 0.6509670661394799,
+      "support": 87.0
+    }
+  },
+  "counts": {
+    "train": 204,
+    "validation": 66,
+    "test": 87
+  },
+  "validation": [
+    {
+      "epoch": 1,
+      "val_macro_f1": 0.3947826086956521,
+      "train_loss": 1.9015282462624943
+    },
+    {
+      "epoch": 2,
+      "val_macro_f1": 0.5800622322294149,
+      "train_loss": 1.2919552554102505
+    },
+    {
+      "epoch": 3,
+      "val_macro_f1": 0.6242887667887669,
+      "train_loss": 0.9001033235998714
+    },
+    {
+      "epoch": 4,
+      "val_macro_f1": 0.6128876678876678,
+      "train_loss": 0.9927697321947884
+    }
+  ],
+  "confusion": [
+    [
+      4,
+      0,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      4,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      9,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      5,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "milliseconds_per_patch": 18.16710689634984
+}

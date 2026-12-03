@@ -1,0 +1,417 @@
+{
+  "region": "Sundarbans, India",
+  "bbox": [
+    88.54,
+    21.84,
+    88.87,
+    22.12
+  ],
+  "resolution": 35,
+  "indexDetails": {
+    "NDVI": "Vegetation greenness. Saturates in dense canopies and responds to season, soil and atmospheric residuals.",
+    "NDWI": "Open-water indicator (green and NIR). Turbid water, wet soil, shadows and built-up pixels may be confused.",
+    "NDBI": "Built-up indicator (SWIR1 and NIR). Dry bare soil can produce a similar response.",
+    "NBR": "Canopy and burn-sensitive contrast. Moisture and seasonal differences can also shift NBR.",
+    "EVI": "Canopy greenness with soil and aerosol corrections. Blue-band noise and small denominators reduce reliability."
+  },
+  "scenes": [
+    {
+      "id": "S2A_T45QXE_20211220T044214_L2A",
+      "collection": "sentinel-2-c1-l2a",
+      "date": "2021-12-20",
+      "cloud": 0.002024,
+      "platform": "sentinel-2a",
+      "resolution": "10 m native RGB \u00b7 20 m SWIR",
+      "bbox": [
+        87.966168,
+        21.602719,
+        89.04083,
+        22.60408
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              87.97294768290303,
+              22.604080062666913
+            ],
+            [
+              87.96616817389219,
+              21.612258586164263
+            ],
+            [
+              89.02661828056635,
+              21.60271870268263
+            ],
+            [
+              89.0408296052679,
+              22.59405619358113
+            ],
+            [
+              87.97294768290303,
+              22.604080062666913
+            ]
+          ]
+        ]
+      },
+      "source": "Copernicus Sentinel-2 / Element 84",
+      "key": "before",
+      "coordinates": [
+        [
+          88.5369811481387,
+          22.123446285011347
+        ],
+        [
+          88.87382740948493,
+          22.123446285011347
+        ],
+        [
+          88.87382740948493,
+          21.836467235029293
+        ],
+        [
+          88.5369811481387,
+          21.836467235029293
+        ]
+      ],
+      "stats": {
+        "NDVI": {
+          "mean": 0.333900511264801,
+          "p10": -0.5729630589485168,
+          "p90": 0.8675801753997803,
+          "pixels": 882637
+        },
+        "NDWI": {
+          "mean": -0.24394825100898743,
+          "p10": -0.7637902498245239,
+          "p90": 0.703968346118927,
+          "pixels": 882637
+        },
+        "NDBI": {
+          "mean": -0.3683774471282959,
+          "p10": -0.5801224112510681,
+          "p90": -0.05401258170604706,
+          "pixels": 882637
+        },
+        "NBR": {
+          "mean": 0.5468562245368958,
+          "p10": 0.2205761969089508,
+          "p90": 0.7992203235626221,
+          "pixels": 882637
+        },
+        "EVI": {
+          "mean": 0.2359897494316101,
+          "p10": -0.11730067431926727,
+          "p90": 0.5192174315452576,
+          "pixels": 882637
+        }
+      },
+      "validPercent": 99.9987537500793
+    },
+    {
+      "id": "S2B_T45QXE_20251214T044608_L2A",
+      "collection": "sentinel-2-c1-l2a",
+      "date": "2025-12-14",
+      "cloud": 0.000401,
+      "platform": "sentinel-2b",
+      "resolution": "10 m native RGB \u00b7 20 m SWIR",
+      "bbox": [
+        87.966168,
+        21.602719,
+        89.04083,
+        22.60408
+      ],
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              87.97294768290305,
+              22.604080062666913
+            ],
+            [
+              87.96616817389219,
+              21.612258586164263
+            ],
+            [
+              89.02661828056637,
+              21.60271870268263
+            ],
+            [
+              89.0408296052679,
+              22.59405619358113
+            ],
+            [
+              87.97294768290305,
+              22.604080062666913
+            ]
+          ]
+        ]
+      },
+      "source": "Copernicus Sentinel-2 / Element 84",
+      "key": "after",
+      "coordinates": [
+        [
+          88.5369811481387,
+          22.123446285011347
+        ],
+        [
+          88.87382740948493,
+          22.123446285011347
+        ],
+        [
+          88.87382740948493,
+          21.836467235029293
+        ],
+        [
+          88.5369811481387,
+          21.836467235029293
+        ]
+      ],
+      "stats": {
+        "NDVI": {
+          "mean": 0.2906878888607025,
+          "p10": -0.7203950881958008,
+          "p90": 0.8701258301734924,
+          "pixels": 882647
+        },
+        "NDWI": {
+          "mean": -0.2077026516199112,
+          "p10": -0.7493149042129517,
+          "p90": 0.8687518239021301,
+          "pixels": 882647
+        },
+        "NDBI": {
+          "mean": -0.3830451965332031,
+          "p10": -0.6321370005607605,
+          "p90": 0.04006672650575638,
+          "pixels": 882637
+        },
+        "NBR": {
+          "mean": 0.5169286727905273,
+          "p10": 0.0674363449215889,
+          "p90": 0.7841800451278687,
+          "pixels": 882635
+        },
+        "EVI": {
+          "mean": 0.23992742598056793,
+          "p10": -0.07261189073324203,
+          "p90": 0.5000634789466858,
+          "pixels": 882647
+        }
+      },
+      "validPercent": 99.99988670455267
+    }
+  ],
+  "areas": {
+    "Sundarbans": [
+      88.54,
+      21.84,
+      88.87,
+      22.12
+    ],
+    "Kolkata": [
+      88.22,
+      22.42,
+      88.54,
+      22.72
+    ],
+    "Bengaluru": [
+      77.46,
+      12.82,
+      77.77,
+      13.13
+    ],
+    "Delhi": [
+      76.98,
+      28.42,
+      77.34,
+      28.76
+    ],
+    "Mumbai": [
+      72.72,
+      18.94,
+      73.04,
+      19.25
+    ],
+    "Asansol": [
+      86.8,
+      23.6,
+      87.15,
+      23.81
+    ]
+  },
+  "regionArea": 1081.2438,
+  "attribution": "Copernicus Sentinel-2 data via Element 84 Earth Search",
+  "limitation": "Optical comparisons can reflect tide, season, sensor response, or residual cloud.",
+  "change": {
+    "area": 124.115775,
+    "increaseArea": 26.0631,
+    "decreaseArea": 98.052675,
+    "coverage": 99.99864045463197,
+    "meanDelta": {
+      "mean": -0.04321226850152016,
+      "p10": -0.18550601601600647,
+      "p90": 0.05146338790655136,
+      "pixels": 882636
+    },
+    "threshold": 0.2
+  },
+  "registrationDiagnostic": {
+    "row": 0,
+    "column": 0,
+    "peak": 0.5605574068761326
+  },
+  "semanticChanges": {
+    "forest-loss": 5.231975,
+    "urban-gain": 0.0,
+    "water-gain": 1.054725,
+    "crop-conversion": 0.52185
+  },
+  "landCoverSource": "EcoSight U-Net \u00b7 WorldCover-trained estimates",
+  "segmentationPerformance": {
+    "tiles": 100,
+    "seconds": 6.009824700013269,
+    "tiles_per_second": 16.63942044761792,
+    "milliseconds_per_tile": 60.09824700013269
+  },
+  "referenceCoverSource": "ESA WorldCover 2021 \u00b7 reference",
+  "referenceCover": [
+    {
+      "id": 0,
+      "name": "Water",
+      "area": 332.20529999999997,
+      "percent": 30.724365772085815
+    },
+    {
+      "id": 1,
+      "name": "Trees",
+      "area": 51.664375,
+      "percent": 4.778235491385014
+    },
+    {
+      "id": 2,
+      "name": "Grassland",
+      "area": 5.180525,
+      "percent": 0.4791264467828625
+    },
+    {
+      "id": 3,
+      "name": "Cropland",
+      "area": 170.3289,
+      "percent": 15.753052179351226
+    },
+    {
+      "id": 4,
+      "name": "Built-up",
+      "area": 0.81585,
+      "percent": 0.07545476792560567
+    },
+    {
+      "id": 5,
+      "name": "Bare ground",
+      "area": 9.7461,
+      "percent": 0.9013785790031814
+    },
+    {
+      "id": 6,
+      "name": "Wetland",
+      "area": 0.037975,
+      "percent": 0.003512158867408072
+    },
+    {
+      "id": 7,
+      "name": "Snow / ice",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 8,
+      "name": "Shrubland",
+      "area": 0.001225,
+      "percent": 0.00011329544733574426
+    },
+    {
+      "id": 9,
+      "name": "Mangroves",
+      "area": 511.26355,
+      "percent": 47.28476130915155
+    },
+    {
+      "id": 10,
+      "name": "Moss / lichen",
+      "area": 0.0,
+      "percent": 0.0
+    }
+  ],
+  "landCover": [
+    {
+      "id": 0,
+      "name": "Water",
+      "area": 312.94217499999996,
+      "percent": 28.9428276536373
+    },
+    {
+      "id": 1,
+      "name": "Trees",
+      "area": 0.064925,
+      "percent": 0.006004665511807099
+    },
+    {
+      "id": 2,
+      "name": "Grassland",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 3,
+      "name": "Cropland",
+      "area": 263.2574,
+      "percent": 24.347672399045145
+    },
+    {
+      "id": 4,
+      "name": "Built-up",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 5,
+      "name": "Bare ground",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 6,
+      "name": "Wetland",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 7,
+      "name": "Snow / ice",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 8,
+      "name": "Shrubland",
+      "area": 0.0,
+      "percent": 0.0
+    },
+    {
+      "id": 9,
+      "name": "Mangroves",
+      "area": 504.978075,
+      "percent": 46.70349528180575
+    },
+    {
+      "id": 10,
+      "name": "Moss / lichen",
+      "area": 0.0,
+      "percent": 0.0
+    }
+  ],
+  "landCoverGeojson": true
+}
