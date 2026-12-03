@@ -48,11 +48,20 @@ Use Python 3.12, Node.js 24, and npm. Clone the repository and open its root fol
 python -m venv .venv
 ```
 
-Activate the virtual environment with `.venv\Scripts\Activate.ps1` on Windows PowerShell or `source .venv/bin/activate` on macOS and Linux.
+Activate the virtual environment with `.\.venv\Scripts\Activate.ps1` on Windows PowerShell or `source .venv/bin/activate` on macOS and Linux.
 
 ```sh
 python -m pip install -r requirements.txt
-python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.7,<3"
+```
+
+Install PyTorch for your platform. [PyTorch installation guide](https://pytorch.org/get-started/locally/)
+
+| Platform | Command |
+| --- | --- |
+| Windows and Linux | `python -m pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.7,<3"` |
+| macOS | `python -m pip install "torch>=2.7,<3"` |
+
+```sh
 python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
 
